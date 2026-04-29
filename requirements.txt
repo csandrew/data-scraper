@@ -1,0 +1,11 @@
+# Core dependencies (pure Python, no compilation)
+requests==2.31.0
+beautifulsoup4==4.12.3
+html5lib==1.1
+fake-useragent==1.5.1
+tenacity==8.2.3
+
+# Optional - only if you need them (install separately)
+# pandas==2.2.1  # Commented out - requires compilation
+# lxml==5.1.0    # Commented out - requires compilation
+# pydantic==2.6.4  # Commented out - requires Rust compiler

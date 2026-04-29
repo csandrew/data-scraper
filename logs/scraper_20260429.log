@@ -1,0 +1,55 @@
+2026-04-29 10:00:17,872 - Main - INFO - main:44 - Scraping https://www.bbc.com/news with news scraper
+2026-04-29 10:00:17,918 - NewsScraper - INFO - scrape:76 - Starting news scrape from: https://www.bbc.com/news
+2026-04-29 10:00:17,931 - NewsScraper - INFO - fetch_page:36 - Fetching: https://www.bbc.com/news
+2026-04-29 10:00:20,493 - NewsScraper - INFO - fetch_page:46 - Successfully fetched: https://www.bbc.com/news (Status: 200)
+2026-04-29 10:00:20,822 - NewsScraper - INFO - parse:61 - Parsed 1 articles
+2026-04-29 10:00:20,823 - NewsScraper - INFO - scrape:90 - Scraping complete. Found 1 articles.
+2026-04-29 10:00:20,836 - CSVExporter - INFO - _ensure_output_directory:20 - Output directory ready: output
+2026-04-29 10:00:20,840 - CSVExporter - INFO - export:48 - Successfully exported 1 rows to output\headlines_20260429_100020.csv
+2026-04-29 10:00:20,911 - Main - DEBUG - main:61 - Sample data: {'title': 'News', 'link': 'https://www.bbc.com/news/live/c4g5lly7qg8t', 'date': '', 'summary': 'In response, Buckingham Palace tells the BBC the King is "naturally mindful" of the government\'s "well-known position" on preventing nuclear proliferation.', 'source_index': 0, 'source_url': 'https://www.bbc.com/news', 'scrape_timestamp': '2026-04-29T10:00:20.823176'}
+2026-04-29 10:00:20,915 - NewsScraper - INFO - close:67 - Session closed
+2026-04-29 10:08:33,688 - Main - INFO - main:51 - Scraping https://www.bbc.com/news with news scraper
+2026-04-29 10:08:33,688 - NewsScraper - INFO - scrape:116 - Starting news scrape from: https://www.bbc.com/news
+2026-04-29 10:08:33,688 - NewsScraper - INFO - fetch_page:36 - Fetching: https://www.bbc.com/news
+2026-04-29 10:08:37,149 - NewsScraper - INFO - fetch_page:46 - Successfully fetched: https://www.bbc.com/news (Status: 200)
+2026-04-29 10:08:37,529 - NewsScraper - INFO - parse:101 - Parsed 30 articles
+2026-04-29 10:08:37,530 - NewsScraper - INFO - scrape:130 - Scraping complete. Found 30 articles.
+2026-04-29 10:08:37,531 - CSVExporter - INFO - _ensure_output_directory:20 - Output directory ready: output
+2026-04-29 10:08:37,535 - CSVExporter - INFO - export:48 - Successfully exported 30 rows to output\bbc_headlines_20260429_100837.csv
+2026-04-29 10:08:37,535 - Main - INFO - main:63 - [SUCCESS] Data saved to: output\bbc_headlines_20260429_100837.csv
+2026-04-29 10:08:37,536 - Main - INFO - main:64 - [INFO] Total records: 30
+2026-04-29 10:08:37,536 - Main - DEBUG - main:68 - Sample data: {'title': "Trump claims King 'agrees' Iran shouldn't have nuclear weapon in White House banquet speech", 'link': 'https://www.bbc.com/news/live/c4g5lly7qg8t', 'date': '', 'summary': '', 'source_index': 0, 'source_url': 'https://www.bbc.com/news', 'scrape_timestamp': '2026-04-29T10:08:37.530071'}
+2026-04-29 10:08:37,539 - NewsScraper - INFO - close:67 - Session closed
+2026-04-29 10:17:13,257 - Main - INFO - main:63 - Using predefined site: bbc (https://www.bbc.com/news)
+2026-04-29 10:17:13,267 - NewsScraper - INFO - __init__:23 - Configured with selectors: article=article, [data-testid="card"]...
+2026-04-29 10:17:13,268 - Main - INFO - main:78 - Starting scrape...
+2026-04-29 10:17:13,268 - NewsScraper - INFO - scrape:90 - Starting news scrape from: https://www.bbc.com/news
+2026-04-29 10:17:13,269 - NewsScraper - INFO - fetch_page:36 - Fetching: https://www.bbc.com/news
+2026-04-29 10:17:15,758 - NewsScraper - INFO - fetch_page:46 - Successfully fetched: https://www.bbc.com/news (Status: 200)
+2026-04-29 10:17:16,085 - NewsScraper - INFO - parse:38 - Found 1 potential article elements
+2026-04-29 10:17:16,102 - NewsScraper - INFO - parse:85 - Successfully parsed 1 articles
+2026-04-29 10:17:16,103 - NewsScraper - INFO - scrape:104 - Scraping complete. Found 1 articles.
+2026-04-29 10:17:16,104 - CSVExporter - INFO - _ensure_output_directory:20 - Output directory ready: output
+2026-04-29 10:17:16,108 - CSVExporter - INFO - export:48 - Successfully exported 1 rows to output\bbc_news_20260429_101716.csv
+2026-04-29 10:17:16,108 - Main - INFO - main:96 - ==================================================
+2026-04-29 10:17:16,109 - Main - INFO - main:97 - SUCCESS! Data saved to: output\bbc_news_20260429_101716.csv
+2026-04-29 10:17:16,109 - Main - INFO - main:98 - Total records: 1
+2026-04-29 10:17:16,109 - Main - INFO - main:99 - ==================================================
+2026-04-29 10:17:16,110 - Main - DEBUG - main:103 - Sample data: {'title': "Trump claims King 'agrees' Iran shouldn't have nuclear weapon in White House banquet speech", 'link': 'https://www.bbc.com/news/live/c4g5lly7qg8t', 'date': '', 'summary': 'In response, Buckingham Palace tells the BBC the King is "naturally mindful" of the government\'s "well-known position" on preventing nuclear proliferation.', 'source_index': 0, 'source_url': 'https://www.bbc.com/news', 'scrape_timestamp': '2026-04-29T10:17:16.103013'}
+2026-04-29 10:17:16,114 - NewsScraper - INFO - close:67 - Session closed
+2026-04-29 10:17:17,529 - Main - INFO - main:63 - Using predefined site: cnn (https://edition.cnn.com)
+2026-04-29 10:17:17,539 - NewsScraper - INFO - __init__:23 - Configured with selectors: article=.container__item, article...
+2026-04-29 10:17:17,539 - Main - INFO - main:78 - Starting scrape...
+2026-04-29 10:17:17,540 - NewsScraper - INFO - scrape:90 - Starting news scrape from: https://edition.cnn.com
+2026-04-29 10:17:17,540 - NewsScraper - INFO - fetch_page:36 - Fetching: https://edition.cnn.com
+2026-04-29 10:17:31,370 - NewsScraper - INFO - fetch_page:46 - Successfully fetched: https://edition.cnn.com (Status: 200)
+2026-04-29 10:17:41,658 - NewsScraper - INFO - parse:38 - Found 88 potential article elements
+2026-04-29 10:17:41,706 - NewsScraper - INFO - parse:85 - Successfully parsed 30 articles
+2026-04-29 10:17:41,707 - NewsScraper - INFO - scrape:104 - Scraping complete. Found 30 articles.
+2026-04-29 10:17:41,710 - CSVExporter - INFO - _ensure_output_directory:20 - Output directory ready: output
+2026-04-29 10:17:41,713 - CSVExporter - INFO - export:48 - Successfully exported 30 rows to output\cnn_news_20260429_101741.csv
+2026-04-29 10:17:41,714 - Main - INFO - main:96 - ==================================================
+2026-04-29 10:17:41,714 - Main - INFO - main:97 - SUCCESS! Data saved to: output\cnn_news_20260429_101741.csv
+2026-04-29 10:17:41,715 - Main - INFO - main:98 - Total records: 30
+2026-04-29 10:17:41,715 - Main - INFO - main:99 - ==================================================
+2026-04-29 10:17:41,718 - NewsScraper - INFO - close:67 - Session closed
